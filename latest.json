@@ -1,0 +1,10 @@
+{
+  "version": "0.5.8",
+  "tag": "v0.5.8",
+  "notes": "0.5.8 更新内容：\n- 程序名统一为「局域网聊天.exe」（免安装单文件）\n- 启动即检测更新（不阻塞主界面加载），优先 Gitee 失败自动切换 GitHub，弹窗确认后下载校验并原地替换重启\n- 支持自由选人建小群（在线/离线均可拉群）、在线/离线两栏折叠\n- 开机自动启动（首次弹窗+设置开关）、消息左下角一键复制全文、按 ESC 藏进系统托盘",
+  "assetName": "LanChat-0.5.8-x64.exe",
+  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.5.8/LanChat-0.5.8-x64.exe",
+  "sha256": "b879b85e405a1e7732c03d9259dd026dd84e19003a0d4212bc2e97ef7c6e61fe",
+  "size": 9140736,
+  "publishedAt": "2026-11-27T15:39:40Z"
+}
