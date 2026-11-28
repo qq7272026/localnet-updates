@@ -1,10 +1,10 @@
 {
-  "version": "0.5.9",
-  "tag": "v0.5.9",
-  "notes": "0.5.9 更新内容：\n- 新增全局唤出窗口快捷键（默认 Alt+1），可将窗口从系统托盘或最小化状态一键显示到前台并聚焦，并支持在设置中自定义修改\n- 全局屏蔽主界面右键菜单与右键点击操作，避免误触无用浏览器右键菜单",
-  "assetName": "LanChat-0.5.9-x64.exe",
-  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.5.9/LanChat-0.5.9-x64.exe",
-  "sha256": "a5d76368381f779db6b980bab0a8cc152dba558ab19533836bcb191446bb385a",
-  "size": 9157120,
-  "publishedAt": "2026-11-27T17:17:48Z"
+  "version": "0.6.0",
+  "tag": "v0.6.0",
+  "notes": "0.6.0 更新内容：\n- 全局唤出快捷键改为双向切换（Alt+1：显示中按下即隐藏到托盘，隐藏时按下即唤出）\n- 设置窗口自适应窗口高度，小窗口下不再被截断\n- 支持 Ctrl+C / Ctrl+V 直接粘贴发送文件与文件夹\n- 新增自定义头像（设置页上传，随消息同步给对端）\n- 新增消息已读回执（单聊显示已读，群聊显示已读 2/5）\n- 新增新消息声音提醒（设置页可关闭）",
+  "assetName": "LanChat-0.6.0-x64.exe",
+  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.6.0/LanChat-0.6.0-x64.exe",
+  "sha256": "ffed4768c1ef8f826a9fe518544e76115562a0eac315c26c9c8dc93edd88a935",
+  "size": 9185280,
+  "publishedAt": "2026-11-28T01:32:04Z"
 }
