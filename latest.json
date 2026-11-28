@@ -1,10 +1,10 @@
 {
-  "version": "0.6.2",
-  "tag": "v0.6.2",
-  "notes": "0.6.2 更新内容：\n- 消息提醒预置 10 种不同风格音效（支持自由切换与试听），并内置限幅放大显著提升响度\n- 新增「对方正在输入…」实时状态提示（单聊与群聊顶栏及消息底部同步展示）\n- 新增工具栏「截图」按钮及原生剪贴板 PNG/DIB 截图直发\n- 截图与普通图片默认直接自动接收（截图自动存入系统 temp 目录）；普通文件与文件夹仍按设置等待对方同意",
-  "assetName": "LanChat-0.6.2-x64.exe",
-  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.6.2/LanChat-0.6.2-x64.exe",
-  "sha256": "16585a3bdd3ee98f48d87bfd97c7d4acb28c0360d5b99478b0d7cb57cabac8ad",
-  "size": 9324032,
-  "publishedAt": "2026-11-28T03:54:01Z"
+  "version": "0.6.3",
+  "tag": "v0.6.3",
+  "notes": "0.6.3 紧急修复：\n- 修复 0.6.2 更新重启后界面白屏问题（修复 React Hook 调用顺序异常）\n- 新增界面错误边界保护与 Hooks 顺序自动化测试防复发\n- 完整包含 10 种更大音量提示音与试听、对方正在输入、截图直发与图片默认自动接收",
+  "assetName": "LanChat-0.6.3-x64.exe",
+  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.6.3/LanChat-0.6.3-x64.exe",
+  "sha256": "8945cca1e5fe55b953b30244f7eaf681fb49bc819f0ea6237f4ecf51faf78478",
+  "size": 9324544,
+  "publishedAt": "2026-11-28T05:37:28Z"
 }
