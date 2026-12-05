@@ -1,10 +1,10 @@
 {
-  "version": "0.6.7",
-  "tag": "v0.6.7",
-  "notes": "v0.6.7 修复：打开聊天记录窗口不再无限放大（改用内部尺寸对账，连续点击也不会越点越大，上下不涨）。含按天分组聊天记录、日期范围筛选、内置看图器、每天9点更新检查等。",
-  "assetName": "localnet-0.6.7-x64-portable.exe",
-  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.6.7/localnet-0.6.7-x64-portable.exe",
-  "sha256": "38cb21a554e8db55125d53d095c4fb74d782fa9bd157708839fd168f7f2c2507",
+  "version": "0.6.8",
+  "tag": "v0.6.8",
+  "notes": "v0.6.8 修正更新资产名（LanChat-0.6.8-x64.exe），修复旧版客户端检查更新报错。内容同 0.6.7：聊天记录窗口不再无限放大、按天分组、日期范围筛选、内置看图器、每天9点更新检查。",
+  "assetName": "LanChat-0.6.8-x64.exe",
+  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.6.8/LanChat-0.6.8-x64.exe",
+  "sha256": "c0eebddb86fffe3996e502b4984494bc9f38f36dc4f37159698f264727b6d6c7",
   "size": 9353216,
-  "publishedAt": "2026-12-05T14:54:05Z"
+  "publishedAt": "2026-12-05T17:42:13Z"
 }
