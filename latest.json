@@ -1,10 +1,10 @@
 {
-  "version": "0.6.6",
-  "tag": "v0.6.6",
-  "notes": "1. 新增应用内置秒开看图器：单击聊天中的截图/图片或点「打开」直接在软件内全屏查看，不再调用系统图片软件。\n2. 内置看图器支持滚轮缩放（25%–500%）、双击缩放、放大拖拽平移、90°旋转、另存为与存为表情，按 Esc 或点空白处关闭。\n3. 图片内嵌预览上限提升至 25 MiB，兼容高分辨率截图。",
-  "assetName": "LanChat-0.6.6-x64.exe",
-  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.6.6/LanChat-0.6.6-x64.exe",
-  "sha256": "cbf46b7398566b91579fc19b4aa544587d809b2cbfa89c9737c8bf09e29605f9",
-  "size": 9348608,
-  "publishedAt": "2026-11-30T03:55:49Z"
+  "version": "0.6.7",
+  "tag": "v0.6.7",
+  "notes": "v0.6.7 修复：打开聊天记录窗口不再无限放大（改用内部尺寸对账，连续点击也不会越点越大，上下不涨）。含按天分组聊天记录、日期范围筛选、内置看图器、每天9点更新检查等。",
+  "assetName": "localnet-0.6.7-x64-portable.exe",
+  "downloadUrl": "https://github.com/qq7272026/localnet-updates/releases/download/v0.6.7/localnet-0.6.7-x64-portable.exe",
+  "sha256": "38cb21a554e8db55125d53d095c4fb74d782fa9bd157708839fd168f7f2c2507",
+  "size": 9353216,
+  "publishedAt": "2026-12-05T14:54:05Z"
 }
